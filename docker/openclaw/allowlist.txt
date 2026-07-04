@@ -1,0 +1,6 @@
+# ClawHub skills allowed in production (supply-chain control)
+CLAWHUB_ALLOWLIST=web-search,github,browser,social-media/xurl,research/blogwatcher,research/arxiv,creative/humanizer
+
+# Berin MCP direct connection (optional — Hermes is primary consumer)
+MCP_BERIN_URL=http://berin-mcp.railway.internal:8080/mcp
+MCP_BERIN_TOKEN=

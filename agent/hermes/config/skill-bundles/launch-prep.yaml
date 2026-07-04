@@ -1,0 +1,11 @@
+name: launch-prep
+description: Full B20 launch prep — research, tokenomics, marketing copy, then deploy.
+skills:
+  - berin-research
+  - berin-tokenomics
+  - berin-launch-marketing
+  - berin-b20
+instruction: |
+  Walk the user through launch prep in order: (1) quick research if needed,
+  (2) recommend tokenomics, (3) draft announcement copy, (4) validate and
+  build deploy payload via berin_b20 MCP. Ask one question at a time.

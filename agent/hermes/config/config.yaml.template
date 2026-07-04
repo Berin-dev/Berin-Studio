@@ -1,0 +1,15 @@
+model:
+  provider: "${HERMES_MODEL_PROVIDER:-openrouter}"
+  name: "${HERMES_MODEL_NAME:-anthropic/claude-sonnet-4}"
+
+gateway:
+  host: "0.0.0.0"
+  port: ${HERMES_GATEWAY_PORT:-8787}
+  auth_token: "${HERMES_GATEWAY_TOKEN}"
+
+memory:
+  enabled: true
+  per_user: true
+
+# Bundled Berin skills live in config/skills/ — synced to local profile by npm run sync:env
+# Slash bundle: /launch-prep (research + tokenomics + marketing + deploy)

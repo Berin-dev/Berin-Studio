@@ -1,0 +1,18 @@
+mcp_servers:
+  berin_b20:
+    url: "${MCP_BERIN_URL}"
+    headers:
+      Authorization: "Bearer ${MCP_BERIN_TOKEN}"
+    enabled: true
+
+  base_agentkit:
+    url: "${MCP_BASE_URL}"
+    headers:
+      Authorization: "Bearer ${MCP_BASE_TOKEN}"
+    enabled: true
+
+  openclaw:
+    url: "${MCP_OPENCLAW_URL}"
+    headers:
+      Authorization: "Bearer ${MCP_OPENCLAW_TOKEN}"
+    enabled: true

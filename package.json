@@ -1,0 +1,10 @@
+{
+  "name": "berin-studio",
+  "private": true,
+  "workspaces": ["mcp/berin-b20"],
+  "scripts": {
+    "build": "npm run build --workspace=@berin-b20/mcp-server",
+    "build:mcp": "npm run build --workspace=@berin-b20/mcp-server",
+    "start:mcp": "npm run start --workspace=@berin-b20/mcp-server"
+  }
+}

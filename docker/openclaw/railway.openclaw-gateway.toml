@@ -1,0 +1,11 @@
+# OpenClaw gateway — Railway one-click reference
+# See https://docs.openclaw.ai/install/railway
+
+[build]
+builder = "DOCKERFILE"
+dockerfilePath = "docker/openclaw/Dockerfile.openclaw-reference"
+
+[deploy]
+healthcheckPath = "/health"
+healthcheckTimeout = 30
+restartPolicyType = "ON_FAILURE"

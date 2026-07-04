@@ -1,0 +1,5 @@
+name: mainnet-prep
+description: Base B20 + Robinhood mainnet deployment readiness
+skills:
+  - berin-mainnet-prep
+  - berin-b20
